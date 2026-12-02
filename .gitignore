@@ -1,0 +1,23 @@
+# Clé privée Cosign
+cosign.key
+
+# Fichiers temporaires / sauvegardes
+ci/local-pipeline.sh.bak
+
+# Rapports générés volumineux
+checkov-*.json
+trivy-*.txt
+
+# Rapport ZAP générés
+zap_avant.html
+zap_apres.html
+zap_ci.html
+
+# Fichiers de preuve générés
+monitor/evidence.log
+monitor/alert_output.txt
+
+# Cache Python
+__pycache__/
+*.pyc
+cosign

@@ -1,0 +1,10 @@
+running 151 rules from 1 config remote-registry_0
+Rules:
+<SKIPPED DATA (too many entries; use --max-log-list-entries)>
+               
+               
+┌─────────────┐
+│ Scan Status │
+└─────────────┘
+  Scanning 15 files tracked by git with 151 Code rules:
+  Scanning 2 files with 151 python rules.
